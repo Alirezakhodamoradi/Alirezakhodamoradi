@@ -22,7 +22,14 @@ I’m **Alirezakhodamoradi** — a Full-stack Developer and Trader from Iran �
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)  
 ![Django](https://img.shields.io/badge/-Django-092E20?style=flat-square&logo=django&logoColor=white)<br>
 [Go](https://img.shields.io/badge/-Go-00ADD8?style=flat-square&logo=go&logoColor=white)<br>
+[Gin](https://img.shields.io/badge/-Gin-008ECF?style=flat-square&logo=go&logoColor=white)<br>
+[Data Science](https://img.shields.io/badge/-Data%20Science-4B8BBE?style=flat-square&logo=pandas&logoColor=white)<br>
+[Machine Learning](https://img.shields.io/badge/-Machine%20Learning-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)<br>
+[Deep Learning](https://img.shields.io/badge/-Deep%20Learning-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)<br>
+[LLM](https://img.shields.io/badge/-LLM-412991?style=flat-square&logo=openai&logoColor=white)<br>
+[n8n](https://img.shields.io/badge/-n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)<br>
 ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white) <br>
+[Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)  
 ![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github&logoColor=white)
 
