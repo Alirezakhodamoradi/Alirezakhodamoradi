@@ -5,7 +5,7 @@ I’m **Alirezakhodamoradi** — a Full-stack Developer and Trader from Iran �
 - 🔭 I’m currently working on a project that will be announced soon.  
 - 🌱 I’m currently learning **AI (Artificial Intelligence)**.  
 - 👯 I’m looking to collaborate on **web design and AI-related projects**.  
-- 💬 Ask me about **HTML, CSS, JavaScript, React, Next.js, Python, Django, Docker, Git, and more**.  
+- 💬 Ask me about **HTML, CSS, JavaScript, React, Next.js, Python, Django, Go, Gin, Ai, Docker, Git, and more**.  
 - 📫 How to reach me: alireza.cod.web@gmail.com  
 - ⚡ Fun fact: I’m very organized and committed to my work, always eager to learn and improve.
 
